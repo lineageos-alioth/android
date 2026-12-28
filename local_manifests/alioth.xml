@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="alioth-org" fetch="https://github.com/lineageos-alioth/" />
+
+  <project path="device/xiaomi/alioth" name="android_device_xiaomi_alioth" remote="alioth-org" />
+  <project path="device/xiaomi/sm8250-common" name="android_device_xiaomi_sm8250-common" remote="alioth-org" />
+  <project path="kernel/xiaomi/sm8250" name="android_kernel_xiaomi_sm8250" remote="alioth-org" />
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="alioth-org" />
+  <project path="vendor/xiaomi/alioth" name="proprietary_vendor_xiaomi_alioth" remote="alioth-org" />
+  <project path="vendor/xiaomi/sm8250-common" name="proprietary_vendor_xiaomi_sm8250-common" remote="alioth-org" />
+</manifest>
